@@ -7,7 +7,7 @@
   <meta name="description" content="Official Google Play Privacy Policy for G.A.mes labs and Senet: Reign of the Pharaohs (com.g.a.mes.senet). Covers offline-first local saves, optional Google Play Games Services, v1.0 ad-free status, security &amp; retention, 13+ privacy, GDPR rights, and data deletion.">
   <meta name="theme-color" content="#1A0D5C">
   <link rel="icon" type="image/png" href="assets/5B_voxel_vibrant.png">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body id="top">
   <a class="skip-link" href="#main-content">Skip to privacy policy</a>
@@ -38,7 +38,7 @@
           <span><strong>Developer:</strong> G.A.mes labs</span>
           <span><strong>App:</strong> Senet: Reign of the Pharaohs</span>
           <span><strong>Package ID:</strong> <code>com.g.a.mes.senet</code></span>
-          <span><strong>Effective Date:</strong> <time datetime="2026-12-07">2026-12-07</time></span>
+          <span><strong>Effective Date:</strong> <time datetime="2026-12-11">2026-12-11</time></span>
         </div>
       </div>
     </section>
@@ -49,10 +49,10 @@
         <section class="summary-box" aria-labelledby="summary-heading">
           <h2 id="summary-heading">Privacy At-a-Glance (v1.0)</h2>
           <ul class="summary-grid">
-            <li><strong>Offline-First Core:</strong> Play all 60 campaign levels, Anubis&rsquo;s Reign, and 2P Pass &amp; Play offline with device-local saves.</li>
-            <li><strong>Optional Play Games Sync:</strong> Google Play Games Services (GPGS v2) sign-in &amp; Saved Games are optional and stay inside your Google account.</li>
-            <li><strong>No Studio Servers:</strong> G.A.mes labs operates no game servers and stores no player gameplay data on studio-controlled servers.</li>
-            <li><strong>Free, Ad-Free &amp; No Data Selling:</strong> Zero ads, zero IAPs, zero data selling. Intended for general audiences aged <strong>13+</strong>.</li>
+            <li><strong>Offline-First Core:</strong> Play all 60 campaign levels, Anubis&rsquo;s Reign, and 2P Pass &amp; Play offline using local device storage (<code>PlayerPrefs</code>).</li>
+            <li><strong>Optional Play Games Sync:</strong> Official Google Play Games Services (GPGS v2) sign-in &amp; Saved Games (<code>senet_campaign_save_v1</code>) are optional and stay inside your Google account.</li>
+            <li><strong>No Studio Servers or UGS:</strong> G.A.mes labs operates no custom game servers, uses no UGS Cloud Save, and collects no GPGS Friends API data.</li>
+            <li><strong>Free, Ad-Free &amp; Zero Analytics SDKs:</strong> Zero ads, zero IAPs, zero third-party ad/analytics SDKs, and zero data selling. Intended for audiences aged <strong>13+</strong>.</li>
           </ul>
         </section>
 
@@ -95,12 +95,12 @@
             To preserve your game progress and preferences on your device, the app stores the following information locally in private application storage (via Unity local save storage / <code>PlayerPrefs</code>):
           </p>
           <ul>
-            <li><strong>Player Nicknames:</strong> The display name you enter or generate for Single-Player mode (and optional local player names in 2-Player Pass &amp; Play).</li>
-            <li><strong>Campaign &amp; Mastery Progress:</strong> Unlocked and completed campaign levels, highest earned stars (<code>0&ndash;3</code> stars across 60 regular campaign levels), <em>Anubis&rsquo;s Reign</em> Royal Jewel Scarab completion seals, and earnable in-game progression balances (if applicable).</li>
-            <li><strong>Gameplay &amp; Comfort Settings:</strong> Selected 3D theme (<em>Sunlit Limestone</em>, <em>Obsidian Night</em>, or <em>Royal Karnak</em>), audio volume/mute settings (Music, SFX, Ambience), Auto-Roll toggle and delay preference, Roll-6 bonus toggles, and tutorial completion status.</li>
+            <li><strong>Chosen In-Game Player Name:</strong> The display name you choose or generate for Single-Player mode (plus optional local player names entered for 2-Player Pass &amp; Play).</li>
+            <li><strong>Campaign &amp; Mastery Progress:</strong> Campaign unlocked levels and best <code>0&ndash;3</code> star scores across all 60 regular campaign levels, plus your 4 <em>Anubis&rsquo;s Reign</em> Royal Jewel Scarab completion seals.</li>
+            <li><strong>Onboarding &amp; App Preferences:</strong> Onboarding and tutorial completion flags, selected 3D board theme (<em>Sunlit Limestone</em>, <em>Obsidian Night</em>, or <em>Royal Karnak</em>), audio volumes and mute toggles, Auto-Roll delay preference, and local 2P defaults (board choice, piece count, and Roll-6 bonus toggles).</li>
           </ul>
           <p>
-            Local-only save data remains strictly in private storage on your Android device. <strong>G.A.mes labs operates no game servers and does not collect, receive, or store your gameplay data on our own servers.</strong> Optional Google Play Games synchronization is described in Section 3.
+            Local-only save data remains strictly in private storage on your Android device. <strong>G.A.mes labs operates no custom game server, uses no Unity Gaming Services (UGS) Cloud Save, and does not collect, receive, or store your gameplay data on studio-controlled servers.</strong> Optional Google Play Games synchronization is described in Section 3.
           </p>
         </section>
 
@@ -108,25 +108,42 @@
         <section class="policy-section" id="gpgs">
           <h2>3. Google Play Games Services (GPGS v2)</h2>
           <p>
-            To offer optional cloud backup, achievements, and leaderboards on Android, <strong>Senet: Reign of the Pharaohs</strong> integrates <strong>Google Play Games Services (GPGS v2)</strong>. Signing into Google Play Games is optional—if you decline sign-in or play offline, full gameplay continues seamlessly on your device.
+            To provide optional cloud backup on Android, <strong>Senet: Reign of the Pharaohs</strong> integrates official <strong>Google Play Games Services (GPGS v2)</strong>. Signing into Google Play Games is completely optional—if you decline sign-in, disconnect later, or play offline, full gameplay continues seamlessly using local-only saves on your device.
           </p>
 
-          <h3>3.1 Features &amp; Data Processed When Signed In</h3>
+          <h3>3.1 Active v1.0 Features &amp; Exact Cloud Data Stored</h3>
           <ul>
-            <li><strong>Optional Sign-In:</strong> When you choose to sign into GPGS v2, Google Play Games identifies your Play Games profile (display name / gamer tag and player ID) strictly within Google&rsquo;s Play Games ecosystem so the app can sync your progress to your Google account. G.A.mes labs does not receive or store your personal Google email or password.</li>
-            <li><strong>Achievements &amp; 180-Star Leaderboards:</strong> Earned campaign milestones (Achievements) and scores (such as total campaign stars <code>0&ndash;180</code> and cleared levels) may be submitted to Google Play Games Leaderboards and Achievements according to your Play Games privacy settings.</li>
-            <li><strong>GPGS Saved Games Backup:</strong> Your game progress snapshot (unlocked levels, best star scores per level, Scarab seals, and gameplay preferences) can be saved to and merged from <strong>Google Play Games Saved Games</strong> inside your own Google account.</li>
-            <li><strong>Platform Stability &amp; Network Metadata:</strong> When Play Games requests occur or when Google Play collects opt-in telemetry, standard transport metadata and aggregated crash/ANR diagnostics may be processed by Google infrastructure (including Google Play Android Vitals) to deliver sync services and maintain app stability.</li>
+            <li><strong>Optional Sign-In:</strong> When you choose to sign into GPGS v2, Google Play Games identifies your Play Games profile (display name / gamer tag and Play Games player ID) strictly within Google&rsquo;s Play Games ecosystem so the app can sync your save to your Google account. G.A.mes labs does not access your Google email address, password, contacts, or <strong>GPGS Friends API</strong> social graph data.</li>
+            <li><strong>Saved Games Cloud Backup (<code>senet_campaign_save_v1</code>):</strong> When signed in, your gameplay progress snapshot is saved to and merged from <strong>Google Play Games Saved Games</strong> inside your personal Google account under slot <code>senet_campaign_save_v1</code>. That cloud snapshot stores only gameplay progress and app preferences:
+              <ul>
+                <li>Campaign unlocked levels &amp; best <code>0&ndash;3</code> stars across all 60 levels</li>
+                <li>4 <em>Anubis&rsquo;s Reign</em> Royal Jewel Scarab seals</li>
+                <li>Chosen in-game player name</li>
+                <li>Onboarding &amp; tutorial flags</li>
+                <li>Settings (3D board theme, audio volumes/toggles, auto-roll delay, and local 2P defaults)</li>
+              </ul>
+            </li>
+            <li><strong>Future-Ready Play Games Hooks (Leaderboards &amp; Achievements):</strong> v1.0 includes future-ready integration hooks for Google Play Games <strong>Achievements</strong> and <strong>Leaderboards</strong>. When active or enabled in Google Play Console, only in-game milestones and campaign scores (such as total campaign stars <code>0&ndash;180</code>) are submitted according to your Google Play Games privacy settings.</li>
+            <li><strong>No UGS Cloud Save &amp; No Custom Game Server:</strong> v1.0 uses no Unity Gaming Services (UGS) Cloud Save, no custom studio backend, and no GPGS Friends API data. Standard transport metadata and aggregated crash/ANR diagnostics may be processed by Google Play infrastructure (including Google Play Android Vitals) to deliver sync services and maintain stability.</li>
           </ul>
 
-          <h3>3.2 Third-Party Service Privacy Policy</h3>
+          <h3>3.2 Strict Purpose Limitation (Google API Services User Data Policy)</h3>
           <p>
-            Data processed through Google Play and Google Play Games Services is governed by Google&rsquo;s Privacy Policy:
+            Any information accessed, processed, or synced through <strong>Google Play Games Services (GPGS v2)</strong> is used <strong>solely to provide and synchronize gameplay features</strong> (cloud save backup/restore and optional Play Games milestones) for <em>Senet: Reign of the Pharaohs</em>. In accordance with Google Play Games Services Terms and the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a> (including Limited Use requirements), GPGS data is <strong>never sold</strong>, <strong>never shared with third-party ad networks or data brokers</strong>, <strong>never used for advertising, profiling, or marketing</strong>, and <strong>never used to train generalized AI or machine-learning models</strong>.
+          </p>
+
+          <h3>3.3 Independent Data Controller Relationship &amp; Google Privacy Policy</h3>
+          <p>
+            When you use Google Play Games Services, <strong>Google LLC</strong> (or <strong>Google Ireland Limited</strong> for residents of the EEA, UK, or Switzerland) acts as an <strong>independent data controller</strong> with respect to your Google Play Games profile, Saved Games cloud storage, Achievements/Leaderboards, and platform-level diagnostics under Google&rsquo;s Privacy Policy. <strong>G.A.mes labs</strong> acts as an independent data controller solely for app-initiated processing within the game client and for any direct support email correspondence you choose to send us.
           </p>
           <ul>
             <li>
               <strong>Google Privacy Policy:</strong>
               <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+            </li>
+            <li>
+              <strong>Google API Services User Data Policy:</strong>
+              <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">https://developers.google.com/terms/api-services-user-data-policy</a>
             </li>
           </ul>
         </section>
@@ -157,6 +174,7 @@
           <ul>
             <li><strong>Zero Third-Party Ad Networks:</strong> v1.0 integrates no advertising SDKs and displays no banner, interstitial, or rewarded ads.</li>
             <li><strong>Zero Real-Money In-App Purchases (IAPs):</strong> v1.0 contains no paid unlocks, microtransactions, subscriptions, or payment processing.</li>
+            <li><strong>Zero Third-Party Analytics or Tracking SDKs:</strong> v1.0 integrates no third-party analytics, attribution, or cross-app behavioral tracking SDKs.</li>
           </ul>
           <p>
             If a future update introduces online multiplayer servers, remote configuration, advertising partners, or Google Play Billing purchases, this Privacy Policy will be updated in advance at this URL and any required consent dialogs (such as EEA/UK GDPR consent) will be presented before activation.
@@ -187,26 +205,26 @@
             <li><strong>Non-Discrimination &amp; Supervisory Complaints:</strong> Exercise privacy rights without discrimination, and lodge a complaint with your local data protection authority in the EEA/UK if concerns remain unresolved.</li>
           </ul>
           <p>
-            Under GDPR, when optional Play Games features are used, processing relies on your <strong>consent</strong> (optional GPGS sign-in) and our <strong>legitimate interest</strong> in maintaining app security and crash-free stability.
+            Under GDPR/UK GDPR, when optional Play Games features are used, app-initiated sync relies on your <strong>consent</strong> (optional GPGS v2 sign-in), which you may withdraw at any time without affecting offline gameplay. For personal data processed independently by Google within Google Play Games, you can exercise your GDPR/UK GDPR and CCPA/CPRA rights directly via Google&rsquo;s privacy settings. G.A.mes labs does not &ldquo;sell&rdquo; or &ldquo;share&rdquo; personal information as defined under CCPA/CPRA.
           </p>
 
           <div class="deletion-steps" id="data-deletion">
             <h3>How to Delete Your Data (Step-by-Step)</h3>
             <p>
-              Because G.A.mes labs operates no game servers and stores no player gameplay data, you can delete all game saves directly using Steps 1 and 2, and request deletion of any support emails via Step 3:
+              Because G.A.mes labs operates no game servers and stores no player gameplay data, you can delete all local and cloud game saves directly using Steps 1 and 2, and request deletion of any support emails via Step 3:
             </p>
             <ol>
               <li>
                 <strong>Delete Local Device Data:</strong>
-                On your Android device, open <strong>Settings &rarr; Apps &rarr; Senet: Reign of the Pharaohs &rarr; Storage &amp; cache &rarr; Clear storage / Clear data</strong>, or uninstall the application. This immediately erases all locally stored campaign stars, player names, and settings.
+                On your Android device, open <strong>Settings &rarr; Apps &rarr; Senet: Reign of the Pharaohs &rarr; Storage &amp; cache &rarr; Clear storage / Clear data</strong>, or uninstall the application. This immediately erases all locally stored <code>PlayerPrefs</code> campaign stars, Scarab seals, player names, and settings.
               </li>
               <li>
-                <strong>Disconnect Play Games &amp; Remove GPGS Cloud Data:</strong>
-                Open the <strong>Google Play Games</strong> app on your device (or visit your <strong>Google Account &rarr; Security / Third-party apps &amp; services</strong>), disconnect <em>Senet: Reign of the Pharaohs</em>, and manage or delete Play Games Saved Games, Achievements, and Leaderboard data via <strong>Play Games &rarr; Settings &rarr; Delete Play Games account &amp; data</strong>.
+                <strong>Disconnect Play Games &amp; Delete GPGS Cloud Saves (<code>senet_campaign_save_v1</code>):</strong>
+                To disconnect the app, open the <strong>Google Play Games</strong> app or visit <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener noreferrer">Google Account Third-Party Connections</a> and remove access for <em>Senet: Reign of the Pharaohs</em>. To delete only this game&rsquo;s Saved Games snapshot (and any associated Play Games data) without removing other games, open <strong>Google Play Games &rarr; Settings &rarr; Delete Play Games account &amp; data &rarr; Delete individual game data &rarr; Senet: Reign of the Pharaohs</strong> (or choose to delete your entire Play Games profile).
               </li>
               <li>
-                <strong>Request Support Correspondence Deletion by Email:</strong>
-                If you have emailed G.A.mes labs support, send a message to <a href="mailto:g.a.mes.games.labs+support@gmail.com">g.a.mes.games.labs+support@gmail.com</a> from that address (or include the email address used) with the subject line <code>Data Deletion Request — Senet (com.g.a.mes.senet)</code>. We will permanently delete all support email correspondence within <strong>30 days</strong> and confirm completion by email, except where limited retention is legally required.
+                <strong>Request Support Assistance or Correspondence Deletion by Email:</strong>
+                Because GPGS cloud saves live inside your private Google account, G.A.mes labs cannot remotely access or erase them on your behalf, but we can assist you with Steps 1&ndash;2. If you have emailed G.A.mes labs support, send a message to <a href="mailto:g.a.mes.games.labs+support@gmail.com">g.a.mes.games.labs+support@gmail.com</a> from that address (or include the email address used) with the subject line <code>Data Deletion Request — Senet (com.g.a.mes.senet)</code>. We will permanently delete all support email correspondence within <strong>30 days</strong> and confirm completion by email, except where limited retention is legally required.
               </li>
             </ol>
           </div>
@@ -265,7 +283,7 @@
       </div>
 
       <div class="footer-bottom">
-        <span>&copy; 2026 G.A.mes labs. Effective Date: 2026-12-07.</span>
+        <span>&copy; 2026 G.A.mes labs. Effective Date: 2026-12-11.</span>
         <span>Official Privacy Policy for Google Play Console.</span>
       </div>
     </div>
